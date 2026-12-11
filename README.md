@@ -54,3 +54,11 @@ AI 協作紀錄：關鍵的 Prompt 和對話
 3. 技術與細分領域代表
 奧義賽博-KY（7823）：聚焦 AI 資安軟體與自動化防禦，毛利率表現突出。
 戴夫寇爾（DEVCORE）：以滲透測試、紅隊演練與資安顧問見長，在攻防實戰與漏洞研究領域知名度高。 
+
+## 證照
+
+* ipsa
+https://ipd.nat.gov.tw/ipas/certification/ISE/exam-info
+
+* CompTIA Security+
+https://hooo.medium.com/%E5%82%99%E8%80%83%E5%BF%83%E5%BE%97-comptia-security-sy0-601-%E4%B8%8A%E7%AF%87-939977ac1bc4
