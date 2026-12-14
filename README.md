@@ -21,6 +21,8 @@ AI 協作紀錄：關鍵的 Prompt 和對話
 ## 想完成的事物
 * 旅遊app(參考鹿人)
 * 遊戲插件
+* 獨立開發遊戲 - 增量遊戲、克蘇魯遊戲
+  要能上傳至steam
 1. 防禦與藍隊（Blue Team / SecOps）
 
 • 居家或個人網路流量監控儀表板：用 Raspberry Pi 或舊電腦抓封包（Suricata / Zeek / tcpdump），搭配 Grafana 視覺化異常連線、DNS 查詢或連往可疑 IP 的狀況。
